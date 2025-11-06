@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyek Palang Pintu Air</title>
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(#a8e063, #56ab2f);
+  color: #073b06;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.85);
+  border-bottom: 3px solid #4caf50;
+  position: relative;
+}
+header h1 {
+  margin-bottom: 5px;
+  color: #2e7d32;
+}
+marquee {
+  color: #1b5e20;
+  font-weight: bold;
+}
+
+/* DAUN JATUH */
+.daun {
+  position: fixed;
+  top: -50px;
+  font-size: 20px;
+  color: #2e7d32;
+  animation: jatuh linear infinite;
+}
+@keyframes jatuh {
+  0% {transform: translateY(0) rotate(0deg); opacity: 1;}
+  100% {transform: translateY(110vh) rotate(360deg); opacity: 0;}
+}
+
+/* KONTEN */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: rgba(255,255,255,0.9);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px #4caf50;
+}
+h2 {
+  border-bottom: 2px solid #4caf50;
+  padding-bottom: 5px;
+  color: #2e7d32;
+}
+
+/* SIMULASI */
+.simulasi {
+  text-align: center;
+  margin-top: 30px;
+}
+.wadah {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  margin-top: 20px;
+}
+.air {
+  width: 120px;
+  height: 200px;
+  border: 3px solid #2e7d32;
+  border-radius: 10px;
+  background: #c8e6c9;
+  position: relative;
+  overflow: hidden;
+}
+.air-dalam {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: #4caf50;
+  transition: height 3s ease;
+}
+button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background: #388e3c;
+}
+
+/* DASHBOARD */
+.dashboard {
+  margin-top: 20px;
+  text-align: center;
+  background: #e8f5e9;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #388e3c;
+}
+
+/* KOMENTAR */
+.komentar {
+  margin-top: 30px;
+}
+.komentar input, .komentar textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+}
+.komentar button {
+  margin-top: 10px;
+}
+.daftar-komentar {
+  margin-top: 15px;
+  background: #f1f8e9;
+  padding: 10px;
+  border-radius: 10px;
+}
+.komentar-item {
+  background: white;
+  border-left: 4px solid #4caf50;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* NAMA KELOMPOK */
+.kelompok {
+  margin-top: 40px;
+  text-align: center;
+  font-weight: bold;
+  background: #e8f5e9;
+  padding: 10px;
+  border-radius: 10px;
+  color: #1b5e20;
+  box-shadow: 0 0 5px #4caf50;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Proyek Palang Pintu Air</h1>
+  <marquee behavior="alternate" scrollamount="4">Simulasi Pengaturan Aliran Air Otomatis untuk Irigasi Sawah 🌾</marquee>
+</header>
+
+<!-- DAUN JATUH -->
+<script>
+for (let i = 0; i < 20; i++) {
+  let daun = document.createElement('div');
+  daun.classList.add('daun');
+  daun.innerHTML = '🍃';
+  daun.style.left = Math.random() * 100 + 'vw';
+  daun.style.animationDuration = (5 + Math.random() * 5) + 's';
+  daun.style.fontSize = (15 + Math.random() * 10) + 'px';
+  daun.style.animationDelay = Math.random() * 5 + 's';
+  document.body.appendChild(daun);
+}
+</script>
+
+<div class="container">
+  <section>
+    <h2>Deskripsi Proyek</h2>
+    <p>Proyek Palang Pintu Air bertujuan untuk mengatur aliran air antar wadah, menyerupai sistem irigasi sawah. Dengan sistem ini, air dapat dialirkan sesuai kebutuhan sehingga mencegah banjir dan kekeringan pada area pertanian.</p>
+  </section>
+
+  <section>
+    <h2>Alat dan Bahan</h2>
+    <ul>
+      <li>Mikrokontroler Arduino</li>
+      <li>Sensor Air</li>
+      <li>Motor Servo</li>
+      <li>Pipa Miniatur Air</li>
+      <li>Power Supply</li>
+      <li>Akrilik</li>
+      <li>lem silikon</li>
+      <li>gergaji</li>
+      <li>kabel jumper</li>
+      <li>selang</li>
+      <li>pompa air</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Manfaat</h2>
+    <ul>
+      <li>Mengatur aliran air secara otomatis</li>
+      <li>Mencegah banjir dan kekeringan</li>
+      <li>Meningkatkan efisiensi penggunaan air di pertanian</li>
+      <li>Media pembelajaran sistem kontrol air otomatis</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Tujuan</h2>
+    <p>Membuat simulasi sistem yang dapat membuka dan menutup pintu air secara otomatis berdasarkan tinggi air untuk menjaga keseimbangan aliran.</p>
+  </section>
+
+  <section>
+    <h2>Cara Kerja</h2>
+    <p>Sensor air akan membaca tinggi air. Jika air mencapai batas maksimum, servo membuka pintu air untuk mengalirkan air ke wadah lain. Saat wadah tujuan penuh, pintu menutup otomatis.</p>
+  </section>
+
+  <section class="simulasi">
+    <h2>Simulasi Aliran Air</h2>
+    <div class="wadah">
+      <div class="air">
+        <div id="air1" class="air-dalam" style="height: 100%;"></div>
+      </div>
+      <div class="air">
+        <div id="air2" class="air-dalam" style="height: 0%;"></div>
+      </div>
+    </div>
+    <br>
+    <button onclick="jalankanSimulasi()">Mulai Simulasi</button>
+    <div class="dashboard" id="status">Status: Menunggu simulasi...</div>
+  </section>
+
+  <section class="komentar">
+    <h2>Komentar & Saran untuk perbaikan</h2>
+    <input type="text" id="nama" placeholder="Nama Anda">
+    <textarea id="pesan" rows="3" placeholder="Tulis komentar atau saran..."></textarea>
+    <button onclick="kirimKomentar()">Kirim</button>
+    <div class="daftar-komentar" id="daftarKomentar"></div>
+  </section>
+
+  <div class="kelompok">
+    <p>Kelompok 4 - SMK Telkom Medan</p>
+    <p>Anggota: Aloina Rananta,Gytha astari,heli rianti,kalmilatu annisa,Natania japerani Dan sila marcelia</p>
+  </div>
+</div>
+
+<script>
+function jalankanSimulasi() {
+  const air1 = document.getElementById('air1');
+  const air2 = document.getElementById('air2');
+  const status = document.getElementById('status');
+
+  status.innerText = 'Status: Air sedang dialirkan...';
+  air1.style.height = '0%';
+  air2.style.height = '100%';
+
+  setTimeout(() => {
+    status.innerText = 'Status: Pemindahan selesai!';
+  }, 3000);
+}
+
+function kirimKomentar() {
+  const nama = document.getElementById('nama').value.trim();
+  const pesan = document.getElementById('pesan').value.trim();
+  const daftar = document.getElementById('daftarKomentar');
+
+  if (nama && pesan) {
+    const div = document.createElement('div');
+    div.className = 'komentar-item';
+    div.innerHTML = `<strong>${nama}</strong><br>${pesan}`;
+    daftar.prepend(div);
+    document.getElementById('nama').value = '';
+    document.getElementById('pesan').value = '';
+  } else {
+    alert('Harap isi nama dan pesan!');
+  }
+}
+</script>
+
+</body>
+</html>
